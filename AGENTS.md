@@ -2,10 +2,10 @@
 
 ## Project identity
 - Website for **Decoevent**, an interior works / fit-out company.
-- Main confirmed services: electrical works, gypsum works, fabrication works, and tile works.
-- Company phone: `0582235658`.
-- International phone format for links: `+971582235658`.
-- WhatsApp URL: `https://wa.me/971582235658`.
+- Main confirmed services: electrical works, gypsum works, fabrication works, and Painting and Flooring.
+- Company phone: `+971 56 761 2221`.
+- International phone format for links: `+971 56 761 2221`.
+- WhatsApp URL: `https://wa.me/+971 56 761 2221`.
 - Portfolio for the website developer: `https://shehin369.github.io/portfolio/`.
 
 ## Required logo asset
@@ -33,7 +33,7 @@ This is a website-development credit only. Do not describe Mohamed as a Decoeven
 5. Keep repeated company details and page content in a central configuration/data source where practical.
 6. Use real company images only when supplied. Do not misrepresent stock photos or placeholders as Decoevent projects.
 7. Do not invent testimonials, project names, customer names, addresses, email addresses, prices, awards, certifications, licences, or years of experience for Decoevent.
-8. Make every navigation item and CTA functional. Use `tel:+971582235658` for calling and the WhatsApp URL above for messaging.
+8. Make every navigation item and CTA functional. Use `tel:+971 56 761 2221` for calling and the WhatsApp URL above for messaging.
 9. If implementing a contact form without a configured backend, connect it to a WhatsApp message flow or clearly document that backend integration is still required. Never show a false “message sent” confirmation.
 10. Follow accessibility and responsive-design best practices: semantic structure, keyboard support, visible focus, labels, contrast, alt text, and reduced-motion support.
 11. Run the available checks/build commands and fix errors before reporting completion.
