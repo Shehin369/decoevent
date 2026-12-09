@@ -20,7 +20,7 @@ document.querySelectorAll(".service-link").forEach((link) => {
     event.preventDefault();
     const service = link.dataset.service;
     const message = `Hello Decoevent, I would like to enquire about ${service}.`;
-    window.open(`https://wa.me/971582235658?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+    window.open(`https://wa.me/971567612221?text=${encodeURIComponent(message)}`, "_blank", "noopener");
   });
 });
 
@@ -69,7 +69,7 @@ form.addEventListener("submit", (event) => {
     `Message: ${values.message}`,
   ].join("\n");
 
-  window.open(`https://wa.me/971582235658?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+  window.open(`https://wa.me/971567612221?text=${encodeURIComponent(message)}`, "_blank", "noopener");
 });
 
 document.querySelector("#year").textContent = new Date().getFullYear();
